@@ -4,6 +4,7 @@
 bucket_name <- "s3://tlegoff/"
 file_path <- "diffusion/projet-stat-groupe30/database/stu_qqq.rds"
 
+fdata <- readRDS(url("https://minio.lab.sspcloud.fr/mathieu18/diffusion/projet/input/fdata.rds"))
 
 
 PISA_raw <- aws.s3::s3read_using(
