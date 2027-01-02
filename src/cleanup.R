@@ -170,7 +170,9 @@ for (i in 1:10) {
   v = paste(paste('PV', as.character(i), sep = ''), 'MPRE', sep = '')
   vars <- append(vars, v)
 }
-
+#WB156Q01HA how many close friends do you have
+#WB158Q01HA How many days a week do you usually spend time with your friends right after school? 
+vsocialisation=c('WB156Q01HA','WB158Q01HA')
 length(vars)
 
 PISA_216 <- PISA_no_NA[, intersect(vars, names(PISA_no_NA))]
